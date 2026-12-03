@@ -101,3 +101,35 @@ On screen, first 3s: 4 marketplaces? Stop trusting the payout total 🛑
 6. Which means the size of your accounts team doesn't matter 🙌
 7. I'm building Journals with my co-founder, a CA who's run his firm for 5+ years, with clients from ₹5 crore to ₹500 crore.
 8. Just comment PAYOUT and I'll DM you 🙏
+
+## Reel 1 as recorded (short cut, 44s, 2026-12-03)
+
+Caption:
+
+```
+If you sell on 4 marketplaces and want every rupee they owe you, stop relying on the payout total 🛑
+
+Match every payout to the orders behind it instead.
+
+At lakhs of orders a month, your team only has time to check the totals.
+
+So of course going order by order feels like it needs a bigger team.
+
+But when AI matches every order, the team doesn't need to chase every single one.
+
+They just need to chase the ones that don't add up.
+
+Which means the size of your accounts team doesn't matter 🙌
+
+I'm building Journals with my co-founder, a CA, for this very reason.
+
+So if you're leaving money on the table because marketplace payouts are such a nuisance to keep track of, DM me and we'll see if we can work something out 🙏
+
+.
+
+.
+
+.
+
+#d2cbrands #amazonseller #flipkartseller #ecommerceindia #d2cfounders
+```
