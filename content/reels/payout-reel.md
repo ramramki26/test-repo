@@ -88,3 +88,16 @@ Just comment: PAYOUT and I'll DM you 🙏
 
 #d2cbrands #amazonseller #flipkartseller #ecommerceindia #d2cfounders
 ```
+
+## Final script for reel 1 (combo A, edited 2026-12-03)
+
+On screen, first 3s: 4 marketplaces? Stop trusting the payout total 🛑
+
+1. If you sell on four marketplaces and want every rupee they owe you, stop trusting the payout total 🛑
+2. Match every payout to the orders behind it instead.
+3. At lakhs of orders a month, your team only has time to check the totals.
+4. So of course going order by order feels like it needs a bigger team.
+5. But when software matches every order, people only have to chase the few that don't add up.
+6. Which means the size of your accounts team doesn't matter 🙌
+7. I'm building Journals with my co-founder, a CA who's run his firm for 5+ years, with clients from ₹5 crore to ₹500 crore.
+8. Just comment PAYOUT and I'll DM you 🙏
