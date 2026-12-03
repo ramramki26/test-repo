@@ -109,6 +109,8 @@ Caption:
 ```
 If you sell on 4 marketplaces and want every rupee they owe you, stop relying on the payout total 🛑
 
+Marketplaces can short-pay you, overcharge fees or skip return credits. One payout total hides it all.
+
 Match every payout to the orders behind it instead.
 
 At lakhs of orders a month, your team only has time to check the totals.
