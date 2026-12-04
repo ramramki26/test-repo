@@ -1,0 +1,20 @@
+{
+  "name": "reel1_payout",
+  "speed": 1.25,
+  "title": "4 marketplaces?\\NStop relying on the payout total",
+  "label": "Ramanan · Co-founder, Journals",
+  "why": "Marketplaces can short-pay you,\\Novercharge fees or skip return credits.\\NOne payout total hides it all.",
+  "why_secs": 9.0,
+  "voice": "highpass=f=80",
+  "fixes": {"journals": "Journals"},
+  "segments": [
+    ["VID20261203205957.mp4", 6.85, 14.35],
+    ["VID20261203210102.mp4", 0.55, 4.40],
+    ["VID20261203210206.mp4", 11.95, 16.00],
+    ["VID20261203210233.mp4", 0.00, 3.65],
+    ["VID20261203210333.mp4", 16.90, 23.75],
+    ["VID20261203210426.mp4", 0.40, 3.50],
+    ["VID20261203210643.mp4", 2.10, 6.55],
+    ["VID20261203210855.mp4", 1.25, 8.31]
+  ]
+}
