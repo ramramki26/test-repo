@@ -102,7 +102,7 @@ On screen, first 3s: 4 marketplaces? Stop trusting the payout total 🛑
 7. I'm building Journals with my co-founder, a CA who's run his firm for 5+ years, with clients from ₹5 crore to ₹500 crore.
 8. Just comment PAYOUT and I'll DM you 🙏
 
-## Reel 1 as recorded (short cut, 44s, 2026-12-03)
+## Reel 1 as posted (short cut at 1.25x, 32s, 2026-12-04)
 
 Caption:
 
@@ -125,7 +125,7 @@ Which means the size of your accounts team doesn't matter 🙌
 
 I'm building Journals with my co-founder, a CA, for this very reason.
 
-So if you're leaving money on the table because marketplace payouts are such a nuisance to keep track of, DM me and we'll see if we can work something out 🙏
+So if you're leaving money on the table because marketplace payouts are such a nuisance to keep track of, DM me 🙏
 
 .
 
